@@ -1,0 +1,11 @@
+<launch>
+    <node name="yolo_detector" pkg="yolo_ros" type="yolo_ros_node.py" output="screen">
+        
+        
+
+        <param name="model_path" value="$(find yolo_ros)/models/yolov8n.trt" />
+        <param name="camera_index" value="0" />
+        <param name="confidence" value="0.5" />
+        <param name="end2end" value="true" />
+    </node>
+</launch>

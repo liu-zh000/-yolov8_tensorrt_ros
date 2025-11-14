@@ -1,0 +1,66 @@
+(yolo_tensor) zhai@zhai:~/tensor_det/tensorrt_yolo_ros$ roslaunch yolo_ros yolo_camera.launch 
+... logging to /home/zhai/.ros/log/e0d56baa-c11b-11f0-a158-488f4cd5f1e6/roslaunch-zhai-14692.log
+Checking log directory for disk usage. This may take a while.
+Press Ctrl-C to interrupt
+Done checking log file disk usage. Usage is <1GB.
+
+started roslaunch server http://zhai:36847/
+
+SUMMARY
+========
+
+PARAMETERS
+ * /rosdistro: noetic
+ * /rosversion: 1.17.4
+ * /yolo_detector/camera_index: 0
+ * /yolo_detector/confidence: 0.5
+ * /yolo_detector/end2end: True
+ * /yolo_detector/model_path: /home/zhai/tensor...
+
+NODES
+  /
+    yolo_detector (yolo_ros/yolo_ros_node.py)
+
+auto-starting new master
+process[master]: started with pid [14710]
+ROS_MASTER_URI=http://localhost:11311
+
+setting /run_id to e0d56baa-c11b-11f0-a158-488f4cd5f1e6
+process[rosout-1]: started with pid [14730]
+started core service [/rosout]
+process[yolo_detector-2]: started with pid [14734]
+============================================================
+强制设置的环境:
+Python路径: /home/zhai/anaconda3/envs/yolo_tensor/bin/python
+sys.path: ['/home/zhai/tensor_det/tensorrt_yolo_ros/devel/lib/yolo_ros', '/opt/ros/noetic/lib/python3/dist-packages', '/home/zhai/anaconda3/envs/yolo_tensor/lib/python38.zip']
+LD_LIBRARY_PATH: /home/zhai/anaconda3/envs/yolo_tensor/lib:/home/zhai/tensor_det/tensorrt_yolo_ros/devel/lib:/opt/ros/noetic/lib
+CUDA_HOME: /home/zhai/anaconda3/envs/yolo_tensor
+============================================================
+当前脚本目录: /home/zhai/tensor_det/tensorrt_yolo_ros/src/yolo_ros/scripts
+utils路径: /home/zhai/tensor_det/tensorrt_yolo_ros/src/yolo_ros/scripts/utils
+/home/zhai/tensor_det/tensorrt_yolo_ros/src/yolo_ros/scripts/utils/utils.py:3: FutureWarning: In the future `np.bool` will be defined as the corresponding NumPy scalar.
+  if not hasattr(np, 'bool'):
+✓ 所有导入成功
+[INFO] [1763098600.499159]: ✅ TensorRT引擎加载成功
+[INFO] [1763098600.871089]: ✅ YOLO ROS节点初始化完成
+[INFO] [1763098600.874512]: 📷 摄像头索引: 0
+[INFO] [1763098600.876737]: 🎯 置信度阈值: 0.5
+[INFO] [1763098603.799078]: FPS: 10.3
+[INFO] [1763098604.800278]: FPS: 30.1
+[INFO] [1763098605.812269]: FPS: 29.8
+[INFO] [1763098606.801354]: FPS: 30.5
+[INFO] [1763098607.799594]: FPS: 30.2
+[INFO] [1763098608.801122]: FPS: 30.1
+[INFO] [1763098609.800472]: FPS: 30.1
+[INFO] [1763098610.799229]: FPS: 30.2
+[INFO] [1763098611.800072]: FPS: 30.1
+[INFO] [1763098612.798684]: FPS: 30.2
+[INFO] [1763098613.799288]: FPS: 30.1
+^C[yolo_detector-2] killing on exit
+[rosout-1] killing on exit
+[master] killing on exit
+shutting down processing monitor...
+... shutting down processing monitor complete
+done
+(yolo_tensor) zhai@zhai:~/tensor_det/tensorrt_yolo_ros$ 
+
